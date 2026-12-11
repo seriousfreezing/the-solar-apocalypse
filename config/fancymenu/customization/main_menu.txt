@@ -1,0 +1,138 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = glsl_shader
+  anchor_point = bottom-centered
+  height = 184
+  stretch_x = true
+  y = -173
+  enable_parallax = true
+  inline_shader_source = float rand(vec2 n) {%%!serialized_property_newline!%%    n = fract(n * vec2(123.34, 456.21));%%!serialized_property_newline!%%    n += dot(n, n + 45.32);%%!serialized_property_newline!%%    return fract(n.x * n.y);%%!serialized_property_newline!%%}%%!serialized_property_newline!%%%%!serialized_property_newline!%%float noise(vec2 n) {%%!serialized_property_newline!%%    vec2 i = floor(n);%%!serialized_property_newline!%%    vec2 f = fract(n);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    f = f * f * (3.0 - 2.0 * f);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float a = rand(i);%%!serialized_property_newline!%%    float b = rand(i + vec2(1.0, 0.0));%%!serialized_property_newline!%%    float c = rand(i + vec2(0.0, 1.0));%%!serialized_property_newline!%%    float d = rand(i + vec2(1.0, 1.0));%%!serialized_property_newline!%%%%!serialized_property_newline!%%    return mix(mix(a, b, f.x), mix(c, d, f.x), f.y);%%!serialized_property_newline!%%}%%!serialized_property_newline!%%%%!serialized_property_newline!%%float fbm(vec2 n) {%%!serialized_property_newline!%%    float total = 0.0;%%!serialized_property_newline!%%    float amplitude = 0.5;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    for (int i = 0; i < 4; i++) {%%!serialized_property_newline!%%        total += noise(n) * amplitude;%%!serialized_property_newline!%%        n *= 2.0;%%!serialized_property_newline!%%        amplitude *= 0.5;%%!serialized_property_newline!%%    }%%!serialized_property_newline!%%%%!serialized_property_newline!%%    return total;%%!serialized_property_newline!%%}%%!serialized_property_newline!%%%%!serialized_property_newline!%%void mainImage(out vec4 fragColor, in vec2 fragCoord) {%%!serialized_property_newline!%%    const vec3 c1 = vec3(0.5, 0.0, 0.1);%%!serialized_property_newline!%%    const vec3 c2 = vec3(0.9, 0.0, 0.0);%%!serialized_property_newline!%%    const vec3 c3 = vec3(0.2, 0.0, 0.0);%%!serialized_property_newline!%%    const vec3 c4 = vec3(1.0, 0.9, 0.0);%%!serialized_property_newline!%%    const vec3 c5 = vec3(0.1);%%!serialized_property_newline!%%    const vec3 c6 = vec3(0.9);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    const vec2 speed = vec2(0.7, 0.4);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    vec2 p = fragCoord.xy * (8.0 / iResolution.xx);%%!serialized_property_newline!%%    p.y *= 1.2;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    vec2 motion = vec2(iTime * 0.35, -iTime * 0.25);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float q = fbm(p + motion);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    vec2 r = vec2(%%!serialized_property_newline!%%        fbm(p + q + motion * speed.x),%%!serialized_property_newline!%%        fbm(p + q - iTime * speed.y)%%!serialized_property_newline!%%    );%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float turbulence = fbm(p + r);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    vec3 color =%%!serialized_property_newline!%%        mix(c1, c2, turbulence) +%%!serialized_property_newline!%%        mix(c3, c4, r.x) -%%!serialized_property_newline!%%        mix(c5, c6, r.y);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float uvX = fragCoord.x / iResolution.x;%%!serialized_property_newline!%%    float uvY = fragCoord.y / iResolution.y;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float surge = noise(vec2(%%!serialized_property_newline!%%        uvX * 3.0 - iTime * 0.3,%%!serialized_property_newline!%%        iTime * 0.15%%!serialized_property_newline!%%    ));%%!serialized_property_newline!%%%%!serialized_property_newline!%%    surge = smoothstep(0.55, 0.9, surge);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float jag = noise(vec2(%%!serialized_property_newline!%%        uvX * 10.0 + iTime * 0.5,%%!serialized_property_newline!%%        iTime * 0.8%%!serialized_property_newline!%%    ));%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float heightScale = 1.0 + surge * (0.6 + 0.5 * jag);%%!serialized_property_newline!%%    heightScale += (jag - 0.5) * 0.25;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float heightModifier = 3.0 / heightScale;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float fade = cos(clamp(%%!serialized_property_newline!%%        1.6 * uvY * heightModifier,%%!serialized_property_newline!%%        0.0,%%!serialized_property_newline!%%        1.57079%%!serialized_property_newline!%%    ));%%!serialized_property_newline!%%%%!serialized_property_newline!%%    fade = pow(fade, 1.5);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    color *= fade;%%!serialized_property_newline!%%%%!serialized_property_newline!%%    float brightness = max(color.r, max(color.g, color.b));%%!serialized_property_newline!%%    float alpha = smoothstep(0.25, 0.7, brightness);%%!serialized_property_newline!%%%%!serialized_property_newline!%%    color = pow(max(color, vec3(0.0)), vec3(0.75));%%!serialized_property_newline!%%%%!serialized_property_newline!%%    fragColor = vec4(color, alpha);%%!serialized_property_newline!%%}
+}
+
+vanilla_button {
+  instance_identifier = 802990
+  anchor_point = top-left
+  x = 2
+  y = 2
+  base_opacity = 0
+}
+
+element {
+  instance_identifier = 0
+  element_type = image
+  anchor_point = mid-centered
+  width = 368
+  height = 92
+  x = -184
+  y = -100
+  source = [source:location]minecraft:textures/gui/title/minecraft.png
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = element
+  anchor_point_element = 0
+  width = 150
+  height = 20
+  x = 123
+  y = 80
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_singleplayer_button
+  width = 150
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_multiplayer_button
+  width = 150
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_options_button
+  width = 150
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = 466370
+  anchor_point = element
+  anchor_point_element = mc_titlescreen_singleplayer_button
+  width = 20
+  height = 20
+  x = -26
+}
+
+vanilla_button {
+  instance_identifier = 490370
+  anchor_point = element
+  anchor_point_element = 466370
+  width = 20
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = 514370
+  anchor_point = element
+  anchor_point_element = 490370
+  width = 20
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = modmenu_titlescreen_mods_button
+  anchor_point = element
+  anchor_point_element = 502370
+  width = 20
+  height = 20
+  y = 26
+}
+
+vanilla_button {
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}

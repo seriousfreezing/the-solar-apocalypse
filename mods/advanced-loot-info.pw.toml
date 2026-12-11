@@ -1,13 +1,13 @@
 name = "Advanced Loot Info"
-filename = "AdvancedLootInfo-fabric-26.2-2.5.0.jar"
+filename = "AdvancedLootInfo-fabric-26.2-2.6.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/PEPVViac/versions/VjIAHw0q/AdvancedLootInfo-fabric-26.2-2.5.0.jar"
+url = "https://cdn.modrinth.com/data/PEPVViac/versions/ljkHCLkP/AdvancedLootInfo-fabric-26.2-2.6.0.jar"
 hash-format = "sha512"
-hash = "0a0806e0fda076ae5513392f8122bea2add6e3f4096e9de3502cc1b7dd1da863fc7d1541d4e7435f6a19d938a62563d3a946e7b64548cf322bc6afc03b5625dd"
+hash = "9e3d5da26e159c24a92d4ed45f926704a59074715c41c86b6e52eb40a9bc0a17b52029ee3079ddd3e22fd941c003fd3801b2764c71310e67be00b06843fbcdef"
 
 [update]
 [update.modrinth]
 mod-id = "PEPVViac"
-version = "VjIAHw0q"
+version = "ljkHCLkP"

@@ -5,10 +5,10 @@ graphicsPreset:"custom"
 maxFps:60
 simulationDistance:8
 realmsNotifications:false
+resourcePacks:["thecopperierage:copperier_copper","file/Creeper Overhaul RP [V1.2.2].zip","continuity:default"]
 telemetryOptInExtra:false
 onboardAccessibility:true
 menuBackgroundBlurriness:0
-resourcePacks:["file/SodiumTranslations.zip","file/Creeper Overhaul RP [V1.2.2].zip","srl_rp/VanillaTweaks.zip","srl_cm/ApocalypseTweaks.zip","continuity:glass_pane_culling_fix","thecopperierage:copperier_copper","continuity:default"]
-soundCategory_music:0.0
+soundCategory_music:0.3
 key_desc.seasonhud.keybind.options:key.keyboard.unknown
 key_inventorysorter.key.config:key.keyboard.unknown

@@ -1,2 +1,8 @@
+*.db
+*.exe
+*.ini
+*.jar
 *.mrpack
-packwiz.exe
+*.py
+.DS_Store
+build/

@@ -1,13 +1,13 @@
 name = "Kaleidoscope Cookery Refabricated"
-filename = "kaleidoscope_cookery-1.6.0.8-fabric+mc26.2.jar"
+filename = "kaleidoscope_cookery-1.7.0.4-fabric+mc26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ct11Kuii/versions/qDGUWEp4/kaleidoscope_cookery-1.6.0.8-fabric%2Bmc26.2.jar"
+url = "https://cdn.modrinth.com/data/Ct11Kuii/versions/O3DrbQOx/kaleidoscope_cookery-1.7.0.4-fabric%2Bmc26.2.jar"
 hash-format = "sha512"
-hash = "0043595fbd58b392ccac98e87a2940c3fb4634cd6f36a9ffc476351e173db2df64fe73579e36cd0622e90b23ce214ecb5abd9409d06fb1c39f8ef7239f346188"
+hash = "7a39867b283763ee0a563d417399e3798e97eb6f55f67ace976263ba1fc1f4ade6cb44c1958de9286bcea62d2d49d12fa7940cf0ad322e67959690365aa0d12c"
 
 [update]
 [update.modrinth]
 mod-id = "Ct11Kuii"
-version = "qDGUWEp4"
+version = "O3DrbQOx"

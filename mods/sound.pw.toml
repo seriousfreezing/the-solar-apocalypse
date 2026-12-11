@@ -1,13 +1,13 @@
 name = "Sounds"
-filename = "sounds-2.5.1+edge+26.2-fabric.jar"
+filename = "sounds-2.7.0+26.2-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/kv2RxMQu/sounds-2.5.1%2Bedge%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/ZouiUX7t/versions/dxXpKQSG/sounds-2.7.0%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "7563d48eea3c195b516130359199ec981826bf1c1aa757b23f5e6f1aca7afb27a5992ac2f37231f9101c5ccb0d13b737a9af37c47169846f826e0b0243188311"
+hash = "37ea721bf595f61676c671317faa70c4392b614ba9d81496eda7b23f56a1dcd73b8f09eae2f147038b8abdb24dc648ac29625e6b37f0df74757e893ac0b39460"
 
 [update]
 [update.modrinth]
 mod-id = "ZouiUX7t"
-version = "kv2RxMQu"
+version = "dxXpKQSG"

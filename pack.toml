@@ -1,12 +1,12 @@
 name = "the-solar-apocalypse"
 author = "SeriousFreezing"
-version = "38.0"
+version = "39.0+alpha"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "eac9fe8cc6038e52133b9fe72655c4d2c2641eed1e267515d75e51e8bc45676e"
+hash = "ffb41b61b1756471e3c81ea3f3d47011e50cd7da182fb1523bf830ee11e2fa29"
 
 [versions]
 fabric = "0.20.1"

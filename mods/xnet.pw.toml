@@ -1,0 +1,13 @@
+name = "XNet"
+filename = "xnet-fabric-26.2-9.0.4-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iu1jkWqa/versions/s5yVuX3F/xnet-fabric-26.2-9.0.4-fabric.jar"
+hash-format = "sha512"
+hash = "0fc26842d4d18e3a4a98e7bd5f1e8ade1a650498f510d38bb82767e955c9e7cad1fef9ac7afec2cca5ac44b557ffdcd4e962952f882210ffe505f4b9d27e3a0d"
+
+[update]
+[update.modrinth]
+mod-id = "iu1jkWqa"
+version = "s5yVuX3F"

@@ -1,0 +1,13 @@
+name = "Exposure-Unofficial"
+filename = "exposure-fabric-26.2-1.9.18-unofficial-beta.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XebnAuVc/versions/uc8CP0B9/exposure-fabric-26.2-1.9.18-unofficial-beta.1.jar"
+hash-format = "sha512"
+hash = "d4a1fb921953acf51c66a89931d28aaaf9c5a1ea4616a52b7bae8eda7319ed7d4dce88bea10c808564764e1daad5d7c65f2432f63fcdcc326291a4798cddd936"
+
+[update]
+[update.modrinth]
+mod-id = "XebnAuVc"
+version = "uc8CP0B9"

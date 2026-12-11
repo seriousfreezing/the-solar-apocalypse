@@ -1,13 +1,13 @@
 name = "Deimos"
-filename = "deimos-26.2-fabric-2.8.jar"
+filename = "deimos-26.2-fabric-2.9.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/3wmn16lt/deimos-26.2-fabric-2.8.jar"
+url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/bFmza5e1/deimos-26.2-fabric-2.9.jar"
 hash-format = "sha512"
-hash = "d08057edf39e4f2c1dfecb402ffc968983ffb5281abf5b5f6aaed6bbc8aecee608038bb3a2492da1c3535b270c2b16ba13799b2617ff73e8c0264705f74a6919"
+hash = "ff8bc90c931af90f877bd17878d87ae5f5b22e25dc9d6c13c2898088915c8e7bbd2d697df1192cb7ad0c8289086b8b34d624f49c607fe22dbdda890b37d3c1eb"
 
 [update]
 [update.modrinth]
 mod-id = "WQaxNzFg"
-version = "3wmn16lt"
+version = "bFmza5e1"

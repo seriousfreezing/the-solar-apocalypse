@@ -1,13 +1,13 @@
 name = "Geckolib"
-filename = "geckolib-fabric-26.2-5.5.5.jar"
+filename = "geckolib-fabric-26.2-5.5.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/7gaQHok7/geckolib-fabric-26.2-5.5.5.jar"
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/615kmd6B/geckolib-fabric-26.2-5.5.8.jar"
 hash-format = "sha512"
-hash = "098f28bbe551551f99e85584b36c37e466dfc46084737ed3644fc8588dae676653f5c5b16393cccff2cb90c5f3779260e0aec5a0e8c5813df3456166c0bce9ec"
+hash = "bc1e164e01711d4560e2d4125e7758b614180a867b0d19a01a5b239fa2f8c14f9c2565043aea7ebb87d58b3fdba42c45ef5c5913886050566836b7e40b942b6d"
 
 [update]
 [update.modrinth]
 mod-id = "8BmcQJ2H"
-version = "7gaQHok7"
+version = "615kmd6B"

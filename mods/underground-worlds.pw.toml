@@ -1,13 +1,13 @@
 name = "Underground Worlds"
-filename = "undergroundworlds-fabric-3.2.1-26.2.jar"
+filename = "undergroundworlds-fabric-3.2.2-26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/g9fDJQZe/versions/vhEkhTCp/undergroundworlds-fabric-3.2.1-26.2.jar"
+url = "https://cdn.modrinth.com/data/g9fDJQZe/versions/sOE0y0VV/undergroundworlds-fabric-3.2.2-26.2.jar"
 hash-format = "sha512"
-hash = "74a3e65e975accc763fe47100224b961368baf3e9feba0f232f1c0f4a23a13b2b036bea78c468a14db1af20263a6a13314e7b5ea520ee07c4db64510f9e442f0"
+hash = "dd821399c334702ebf0df2bee9a02ba12053a800871f9c4f3da92b493bde0427a547a5e43a935592b968fd96f45d26847f02af0e4bae7cfb935fef2ca420c1f6"
 
 [update]
 [update.modrinth]
 mod-id = "g9fDJQZe"
-version = "vhEkhTCp"
+version = "sOE0y0VV"

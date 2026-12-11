@@ -1,13 +1,13 @@
 name = "Oh My, Meteors! - A meteorites mod"
-filename = "ohmymeteors-1.5.0+26.2.jar"
+filename = "ohmymeteors-1.5.1+26.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/O9ayDkK0/versions/6Hs9dyeE/ohmymeteors-1.5.0%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/O9ayDkK0/versions/VBdAJ9F2/ohmymeteors-1.5.1%2B26.2.jar"
 hash-format = "sha512"
-hash = "fe4d1829998788e5c8da8d935aaa1ffe7dfa776082b541c3128be358d5343d2c4f82991fe0824892addc04342419b407c0396b9a7b43ddb8240114d3829b7146"
+hash = "f0676cdcba5e5d5235895124070798cd6b93dfeeabdf302774144667643a5d3fac1e8b3ed9fa7f09f70a386786938f7c39a1070493f66f6b54957a864c8fc94c"
 
 [update]
 [update.modrinth]
 mod-id = "O9ayDkK0"
-version = "6Hs9dyeE"
+version = "VBdAJ9F2"

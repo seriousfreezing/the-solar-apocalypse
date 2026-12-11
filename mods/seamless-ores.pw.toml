@@ -1,0 +1,13 @@
+name = "Seamless Ores"
+filename = "seamlessores-fabric-6.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oWpIIBJu/versions/m05IVCOH/seamlessores-fabric-6.1.0.jar"
+hash-format = "sha512"
+hash = "1fe66756155a8249eace35f2c168f221d061333b337484276f74d870e509b5440cece1745885c963c102731ad41c1148744fa24ae1b1e0ff66ffbe3c873861e1"
+
+[update]
+[update.modrinth]
+mod-id = "oWpIIBJu"
+version = "m05IVCOH"

@@ -1,0 +1,13 @@
+##[customization]
+B:modpack_mode = 'true';
+
+##[window]
+S:custom_window_title = 'The Apocalypse Solar';
+B:show_custom_window_icon = 'true';
+S:custom_window_icon_16 = '/config/fancymenu/assets/icon16x.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/icon32x.png';
+S:custom_window_icon_macos = '/config/fancymenu/assets/icon.icns';
+
+##[global_customizations]
+S:global_button_label_hover_color = '#E71515FF';
+S:global_slider_label_hover_color = '#E71515FF';

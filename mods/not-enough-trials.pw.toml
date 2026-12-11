@@ -1,13 +1,13 @@
 name = "Not Enough Trials"
-filename = "NotEnoughTrials-26.2-v6.0.jar"
+filename = "NotEnoughTrials-26.2-v7.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1W5PhsYU/versions/TmoVW2PN/NotEnoughTrials-26.2-v6.0.jar"
+url = "https://cdn.modrinth.com/data/1W5PhsYU/versions/zAZQEqTT/NotEnoughTrials-26.2-v7.2.jar"
 hash-format = "sha512"
-hash = "02e71af3481c2cb8336e6b3fa5c1e0185d9421203b86245869bf81ea850142daee54346c3ddd5eccab867d0d2934112131807b806083b6865c6f337810dd4929"
+hash = "1f80e0e30dbd97bc82465855cfeec1f3a56c1e1507b80812c8a54ba4ddd6e85ef710c964ae56d367ca4412766c48b64f47fd0e82f74cbf1e8900b63bbafba274"
 
 [update]
 [update.modrinth]
 mod-id = "1W5PhsYU"
-version = "TmoVW2PN"
+version = "zAZQEqTT"

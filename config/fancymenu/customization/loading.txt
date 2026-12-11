@@ -1,0 +1,87 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = level_loading_screen
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  anchor_point = element
+  anchor_point_element = 0
+  width = 32
+  height = 32
+  x = 3
+  y = 3
+  source = [source:local]/config/fancymenu/assets/loading.afma
+  image_tint = #3F3F3F
+}
+
+element {
+  instance_identifier = 0
+  element_type = image
+  anchor_point = mid-centered
+  width = 32
+  height = 32
+  x = -103
+  y = -20
+  source = [source:local]/config/fancymenu/assets/loading.afma
+}
+
+element {
+  instance_identifier = 1
+  element_type = text_v2
+  anchor_point = element
+  anchor_point_element = 0
+  width = 350
+  height = 32
+  x = 40
+  y = 6
+  source = {"placeholder":"vanillabuttonlabel","values":{"locator":"level_loading_screen:downloading_terrain_text"}}
+  source_mode = direct
+  scale = 2.0
+}
+
+element {
+  element_type = shape
+  anchor_point = element
+  anchor_point_element = 2
+  width = 220
+  height = 15
+  x = 3
+  y = 3
+  color = #3F3F3F
+}
+
+element {
+  instance_identifier = 2
+  element_type = progress_bar
+  anchor_point = element
+  anchor_point_element = 1
+  width = 220
+  height = 15
+  x = -40
+  y = 35
+  progress_source = {"placeholder":"world_load_progress"}
+  bar_color = #CC2127
+  background_color = #000000FF
+}
+
+vanilla_button {
+  instance_identifier = chunks
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = downloading_terrain_text
+  is_hidden = true
+}
+
+vanilla_button {
+  instance_identifier = progress_bar
+  is_hidden = true
+}

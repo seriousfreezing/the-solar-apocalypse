@@ -1,0 +1,13 @@
+name = "RFTools Base"
+filename = "rftoolsbase-fabric-26.2-8.0.5-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/5b4gPWUh/rftoolsbase-fabric-26.2-8.0.5-fabric.jar"
+hash-format = "sha512"
+hash = "53a2f68900005d34ae7b54e39f40bcef72d634374b6169388dcaacc66e4cfb2d89e672df7ae7e9a173bfad005d9d7a144e337dd10cfb9608f8f498250d6602e0"
+
+[update]
+[update.modrinth]
+mod-id = "hIO8IsD8"
+version = "5b4gPWUh"
