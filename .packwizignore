@@ -1,8 +1,11 @@
+.DS_Store
 .github/
-projects/
+build/
+desktop.ini
+LICENSE
+*.db
 *.exe
 *.jar
-*.ini
+*.md
 *.mrpack
-LICENSE
-README.md
+*.py
